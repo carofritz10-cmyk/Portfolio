@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carolina Ivanna Fritz Sandoval — Interpreter (English ↔ Spanish)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FAF8F4',
+            paper: '#FFFFFF',
+            charcoal: '#232422',
+            muted: '#5D5F5B',
+            line: '#E5DFD5',
+            terracotta: '#9E5A44',
+            slatewarm: '#4D5B64'
+          },
+          fontFamily: {
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #FAF8F4;
+      color: #232422;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-terracotta/15 selection:text-charcoal">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-30 bg-cream/95 backdrop-blur border-b border-line">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="font-serif text-lg sm:text-xl text-charcoal tracking-tight truncate">
+        Carolina Ivanna Fritz Sandoval
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-muted">
+        <a href="#profile" class="hover:text-charcoal transition-colors">Profile</a>
+        <a href="#experience" class="hover:text-charcoal transition-colors">Experience</a>
+        <a href="#specialties" class="hover:text-charcoal transition-colors">Specialties</a>
+        <a href="#skills" class="hover:text-charcoal transition-colors">Skills</a>
+        <a href="#education" class="hover:text-charcoal transition-colors">Education</a>
+        <a href="#contact" class="hover:text-charcoal transition-colors">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="max-w-4xl mx-auto px-5 sm:px-8 py-14 sm:py-20 space-y-16 sm:space-y-20">
+
+    <!-- Hero Section -->
+    <section class="border-b border-line pb-14">
+      <p class="text-xs uppercase tracking-[0.18em] text-terracotta font-medium mb-3">
+        Choele Choel, Río Negro, Argentina &nbsp;·&nbsp; Available Remote
+      </p>
+      <h1 class="font-serif text-4xl sm:text-5xl text-charcoal leading-tight tracking-tight mb-3">
+        Carolina Ivanna Fritz Sandoval
+      </h1>
+      <p class="text-lg sm:text-xl text-slatewarm font-medium mb-8">
+        Interpreter (English ↔ Spanish)
+      </p>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <a
+          href="mailto:carofritz10@gmail.com"
+          class="inline-flex items-center justify-center rounded-lg bg-terracotta text-white text-sm font-medium px-5 py-3 hover:bg-terracotta/90 transition-colors"
+        >
+          Send an Email
+        </a>
+        <button
+          type="button"
+          id="hero-copy-btn"
+          onclick="copyEmail('hero-copy-label')"
+          class="inline-flex items-center justify-center rounded-lg border border-line bg-paper text-charcoal text-sm font-medium px-5 py-3 hover:border-terracotta/50 transition-colors"
+        >
+          <span id="hero-copy-label">Copy Email</span>
+          <span class="text-muted font-normal ml-2 hidden sm:inline">· carofritz10@gmail.com</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Profile / About Section -->
+    <section id="profile" class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10">
+      <div class="md:col-span-4">
+        <h2 class="font-serif text-2xl sm:text-3xl text-charcoal">Profile</h2>
+      </div>
+      <div class="md:col-span-8">
+        <p class="text-base sm:text-[17px] leading-relaxed text-charcoal/90">
+          English–Spanish interpreter with remote experience supporting U.S.-based calls. Experienced in bidirectional consecutive interpreting across medical, U.S. mortgage, banking, insurance, legal/administrative, and customer service topics. Reliable note-taking, steady pacing, and careful handling of private information.
+        </p>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10">
+      <div class="md:col-span-4">
+        <h2 class="font-serif text-2xl sm:text-3xl text-charcoal">Experience</h2>
+      </div>
+      <div class="md:col-span-8 rounded-xl border border-line bg-paper p-6 sm:p-8">
+        <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 mb-1">
+          <h3 class="font-serif text-xl sm:text-2xl text-charcoal">
+            Interpreter (English ↔ Spanish)
+          </h3>
+          <span class="text-xs font-medium text-terracotta uppercase tracking-wider">
+            October 2025 – Present
+          </span>
+        </div>
+        <p class="text-sm text-muted mb-5">Remote</p>
+        <ul class="space-y-3 text-sm sm:text-[15px] leading-relaxed text-charcoal/90 list-disc pl-5 marker:text-terracotta/70">
+          <li>Bidirectional consecutive interpreting (English to Spanish and Spanish to English) on 7.5-hour shifts.</li>
+          <li>Medical &amp; healthcare: appointments, visits, prescriptions, health insurance questions, and basic follow-ups.</li>
+          <li>U.S. mortgages &amp; banking: mortgage loans, refinancing, account inquiries, verifications, and general support.</li>
+          <li>Legal &amp; administrative: hearings, paperwork, insurance claims, utilities, and customer service.</li>
+          <li>5/5 average across call quality evaluations.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section id="specialties" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 border-b border-line pb-3">
+        <h2 class="font-serif text-2xl sm:text-3xl text-charcoal">Specialties</h2>
+        <span class="text-xs uppercase tracking-wider text-muted">English ↔ Spanish</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <article class="rounded-xl border border-line bg-paper p-6">
+          <h3 class="font-serif text-xl text-charcoal mb-2">Medical &amp; Healthcare</h3>
+          <p class="text-sm leading-relaxed text-muted">
+            Appointments, visits, prescriptions, health insurance questions, and basic follow-ups.
+          </p>
+        </article>
+        <article class="rounded-xl border border-line bg-paper p-6">
+          <h3 class="font-serif text-xl text-charcoal mb-2">U.S. Mortgages &amp; Banking</h3>
+          <p class="text-sm leading-relaxed text-muted">
+            Mortgage loans, refinancing, account inquiries, verifications, and general support.
+          </p>
+        </article>
+        <article class="rounded-xl border border-line bg-paper p-6">
+          <h3 class="font-serif text-xl text-charcoal mb-2">Legal &amp; Administrative</h3>
+          <p class="text-sm leading-relaxed text-muted">
+            Hearings, paperwork, and formal administrative calls handled with clarity and discretion.
+          </p>
+        </article>
+        <article class="rounded-xl border border-line bg-paper p-6">
+          <h3 class="font-serif text-xl text-charcoal mb-2">Insurance &amp; Customer Service</h3>
+          <p class="text-sm leading-relaxed text-muted">
+            Insurance claims, utilities, billing inquiries, and general customer support.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10">
+      <div class="md:col-span-4">
+        <h2 class="font-serif text-2xl sm:text-3xl text-charcoal">Skills</h2>
+      </div>
+      <div class="md:col-span-8 rounded-xl border border-line bg-paper p-6 sm:p-8 space-y-4 text-sm sm:text-[15px] leading-relaxed text-charcoal/90">
+        <div>
+          <span class="font-semibold text-charcoal">Languages:</span>
+          Spanish (native) and English (advanced/working proficiency for interpreting).
+        </div>
+        <div>
+          <span class="font-semibold text-charcoal">Topics:</span>
+          Medical/healthcare, U.S. mortgages, banking, insurance, and legal/administrative.
+        </div>
+        <div>
+          <span class="font-semibold text-charcoal">Working skills:</span>
+          Note-taking, active listening, confidentiality, handling back-to-back calls, keeping personal glossaries and quick term lookups, and remote setup in a dedicated room.
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10">
+      <div class="md:col-span-4">
+        <h2 class="font-serif text-2xl sm:text-3xl text-charcoal">Education</h2>
+      </div>
+      <div class="md:col-span-8 rounded-xl border border-line bg-paper p-6 sm:p-8">
+        <p class="text-base font-medium text-charcoal">High School Diploma (Completed)</p>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="border-t border-line pt-14">
+      <div class="rounded-xl border border-line bg-paper p-8 sm:p-10 text-center max-w-2xl mx-auto space-y-5">
+        <h2 class="font-serif text-3xl text-charcoal">Contact</h2>
+        <p class="text-sm sm:text-base text-muted">
+          For remote interpreting inquiries, availability, or scheduling, feel free to reach out directly by email.
+        </p>
+        <p class="text-lg sm:text-xl font-medium text-charcoal break-all">
+          <a href="mailto:carofritz10@gmail.com" class="hover:text-terracotta transition-colors">
+            carofritz10@gmail.com
+          </a>
+        </p>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <button
+            type="button"
+            onclick="copyEmail('contact-copy-label')"
+            class="inline-flex items-center justify-center rounded-lg border border-line bg-cream text-charcoal text-sm font-medium px-5 py-2.5 hover:border-terracotta/50 transition-colors"
+          >
+            <span id="contact-copy-label">Copy Email</span>
+          </button>
+          <a
+            href="mailto:carofritz10@gmail.com"
+            class="inline-flex items-center justify-center rounded-lg bg-terracotta text-white text-sm font-medium px-5 py-2.5 hover:bg-terracotta/90 transition-colors"
+          >
+            Send an Email
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-line py-8 text-center text-xs text-muted">
+    <div class="max-w-4xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <span>Carolina Ivanna Fritz Sandoval</span>
+      <span>© 2026</span>
+    </div>
+  </footer>
+
+  <script>
+    function copyEmail(labelId) {
+      const email = 'carofritz10@gmail.com';
+      const label = document.getElementById(labelId);
+      const originalText = 'Copy Email';
+
+      try {
+        const tempInput = document.createElement('input');
+        tempInput.value = email;
+        document.body.appendChild(tempInput);
+        tempInput.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempInput);
+      } catch (e) {
+        // Fallback if copy command is blocked
+      }
+
+      if (label) {
+        label.textContent = 'Copied!';
+        setTimeout(() => {
+          label.textContent = originalText;
+        }, 2000);
+      }
+    }
+  </script>
+</body>
+</html>
